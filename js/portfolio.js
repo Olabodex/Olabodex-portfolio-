@@ -23,10 +23,11 @@ const dialog = document.querySelector('#search-dialog');
 const input = document.querySelector('#search-input');
 const results = document.querySelector('#search-results');
 const entries = [
+ ['GridSense electricity planning PWA', '#gridsense', 'Featured project'],
  ['View resume PDF', 'resume/Ponle-Olabode-Resume.pdf', 'Resume'],
  ['Ladylikedee Shopify storefront', 'https://ladylikedee.com', 'Project'],
  ['Flight Management App Python', 'https://github.com/Olabodex/Flight-Magagenemt-App', 'Project'],
- ['Biometric authentication system', 'https://biometric-auth-system.vercel.app/', 'Project'],
+ ['BioChain biometric authentication', '#biochain', 'Featured project'],
  ['LinkedIn', 'https://www.linkedin.com/in/ponle-bode-08687925a/', 'Link'],
  ['Selected Work', '#projects', 'Section'], ['Experience', '#experience', 'Section'],
  ['Education', '#education', 'Section'], ['My toolkit', '#stack', 'Section'], ['Contact Olabode', '#contact', 'Section'],
