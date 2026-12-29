@@ -23,6 +23,7 @@ const dialog = document.querySelector('#search-dialog');
 const input = document.querySelector('#search-input');
 const results = document.querySelector('#search-results');
 const entries = [
+ ['AdiatOke client landing page', '#adiatoke', 'Project'],
  ['GridSense electricity planning PWA', '#gridsense', 'Featured project'],
  ['View resume PDF', 'resume/Ponle-Olabode-Resume.pdf', 'Resume'],
  ['Ladylikedee Shopify storefront', 'https://ladylikedee.com', 'Project'],
